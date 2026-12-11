@@ -4,7 +4,7 @@ class Channel {
   final String name;
   final bool isLocked;
   final List<String> members; 
-
+// Test workflow frontend
   Channel({
     required this.id,
     required this.roomID,
