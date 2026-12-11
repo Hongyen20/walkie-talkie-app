@@ -14,6 +14,7 @@ type AuthHandler struct {
 	authService *service.AuthService
 }
 
+//Test
 func NewAuthHandler(authService *service.AuthService) *AuthHandler {
 	return &AuthHandler{authService: authService}
 }
